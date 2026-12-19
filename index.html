@@ -1,21 +1,44 @@
 <!doctype html>
-  <html lang="en">
-  <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>WeatherPower</title>
-  <style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(circle at top, #143b60, #071522 70%); color: #f4f8fc; font-family: system-ui, sans-serif; }
-main { text-align: center; padding: 2rem; }
-h1 { font-size: clamp(3rem, 9vw, 6rem); letter-spacing: -0.04em; margin: .2em 0; }
-p { color: #b9d0e0; letter-spacing: .08em; }
-  </style>
-  </head>
-  <body>
-  <main>
-  <p>WEATHERPOWER.NET</p>
-  <h1>WeatherPower</h1>
-  <p>Coming soon.</p>
-  </main>
-  </body>
-  </html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>WeatherPower: forecasts, radar and weather tools</title>
+<meta name="description" content="Every WeatherPower product in one place: the website, Android app, Radar 4.0, Radar Simulator, WeBot Live, Studio, Thumbnail Maker and API.">
+<link rel="canonical" href="https://weatherpower.net/">
+<meta property="og:title" content="WeatherPower: forecasts, radar and weather tools">
+<meta property="og:description" content="Every WeatherPower product in one place: the website, Android app, Radar 4.0, Radar Simulator, WeBot Live, Studio, Thumbnail Maker and API.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://weatherpower.net/">
+<meta property="og:image" content="https://weatherpower.net/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a111c">
+<link rel="icon" href="/img/icon.png">
+<link rel="apple-touch-icon" href="/img/icon.png">
+<link rel="stylesheet" href="/style.css?v=e042c93d">
+<script src="/site.js?v=e042c93d" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="brand" href="/"><img src="/img/logo.webp" width="34" height="34" alt=""><span>WeatherPower</span></a>
+<nav class="tabs" aria-label="Products"><a href="/" aria-current=page>All</a><a href="/web/">Website</a><a href="/app/">Mobile app</a><a href="/radar/">Radar 4.0</a><a href="/simulator/">Simulator</a><a href="/webot/">WeBot Live</a><a href="/studio/">Studio</a><a href="/thumbnails/">Thumbnails</a><a href="/api/">Developer API</a><a href="/more/">More tools</a><a href="/next/">Coming next</a></nav>
+</header>
+<main id="main">
+<div class="intro"><h1>Everything WeatherPower, in one place.</h1><p>Forecasts, live radar, a storm simulator, a 24/7 stream and tools for creators. Pick one to take a look.</p></div>
+<div class="mosaic"><a class="tile t-web" href="/web/"><span class="tt"><b>Website</b><span>Local forecasts, radar and alerts</span></span><span class="tm" aria-hidden="true"><img src="/img/web.webp" width="1365" height="710" alt=""></span></a><a class="tile t-app" href="/app/"><span class="tt"><b>Mobile app</b><span>Free on Android, no ads</span></span><span class="tm" aria-hidden="true"><img src="/img/app-today.webp" width="600" height="1300" alt=""></span></a><a class="tile t-radar" href="/radar/"><span class="tt"><b>Radar 4.0</b><span>Super-resolution Level II radar</span></span><span class="tm" aria-hidden="true"><img src="/img/radar.webp" width="1400" height="664" alt=""></span></a><a class="tile t-simulator" href="/simulator/"><span class="tt"><b>Simulator</b><span>Build storms, issue the warnings</span></span><span class="tm" aria-hidden="true"><img src="/img/sim.webp" width="384" height="500" alt=""></span></a><a class="tile t-webot" href="/webot/"><span class="tt"><b>WeBot Live</b><span>The 24/7 weather stream</span></span><span class="tm" aria-hidden="true"><img src="/img/webot.webp" width="640" height="640" alt=""></span></a><a class="tile t-studio" href="/studio/"><span class="tt"><b>Studio</b><span>Your own live weather show</span></span><span class="tm" aria-hidden="true"><img src="/img/studio.webp" width="1400" height="788" alt=""></span></a><a class="tile t-thumbnails light" href="/thumbnails/"><span class="tt"><b>Thumbnails</b><span>Bold thumbnails from live maps</span></span><span class="tm" aria-hidden="true"><img src="/img/thumb.webp" width="1400" height="875" alt=""></span></a><a class="tile t-api light" href="/api/"><span class="tt"><b>Developer API</b><span>Radar, models and soundings</span></span><span class="tm" aria-hidden="true"><pre class="code"><code><span>GET</span> /v1/sounding
+    ?lat=35.22
+    &amp;lon=-97.44
+    &amp;model=hrrr
+
+<span>X-API-Key:</span> wp_your_key</code></pre></span></a>
+<a class="tile t-more" href="/more/"><span class="tt"><b>More tools</b><span>Severe Center, games, maps and history</span></span></a>
+<a class="tile t-next" href="/next/"><span class="tt"><b>Coming next</b><span>Android TV, iPhone, StormCore and more</span></span></a></div>
+</main>
+<footer>
+<p>Forecasts and simulations from WeatherPower are not official National Weather Service products. In dangerous weather, follow your local NWS office and emergency officials.</p>
+<nav aria-label="Footer"><a href="https://www.youtube.com/@weatherpower">YouTube</a><a href="https://x.com/joshyarbroughwx">X</a><a href="https://discord.gg/th2akBeqVx">Discord</a><a href="https://weatherpower.app/privacy-policy">Privacy</a><a href="https://weatherpower.app/tos">Terms</a><a href="https://weatherpower.app/ai-transparency">AI use</a><span>© 2026 WeatherPower</span></nav>
+</footer>
+</body>
+</html>
